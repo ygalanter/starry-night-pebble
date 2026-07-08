@@ -1,0 +1,106 @@
+{
+  "name": "starry",
+  "author": "Yuriy Galanter",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "pebble": {
+    "displayName": "Starry",
+    "uuid": "8eb40a50-c20c-4ecb-b959-b15dfc5c5f56",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "diorite",
+      "emery",
+      "flint"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "messageKeys": [
+      "starColor",
+      "vacuumColor",
+      "showBattery",
+      "showActivity",
+      "goalSteps",
+      "goalCalories",
+      "goalDistance",
+      "goalActiveMinutes"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "png",
+          "name": "DIGIT_0",
+          "file": "images/digit-0.png"
+        },
+        {
+          "type": "png",
+          "name": "DIGIT_1",
+          "file": "images/digit-1.png"
+        },
+        {
+          "type": "png",
+          "name": "DIGIT_2",
+          "file": "images/digit-2.png"
+        },
+        {
+          "type": "png",
+          "name": "DIGIT_3",
+          "file": "images/digit-3.png"
+        },
+        {
+          "type": "png",
+          "name": "DIGIT_4",
+          "file": "images/digit-4.png"
+        },
+        {
+          "type": "png",
+          "name": "DIGIT_5",
+          "file": "images/digit-5.png"
+        },
+        {
+          "type": "png",
+          "name": "DIGIT_6",
+          "file": "images/digit-6.png"
+        },
+        {
+          "type": "png",
+          "name": "DIGIT_7",
+          "file": "images/digit-7.png"
+        },
+        {
+          "type": "png",
+          "name": "DIGIT_8",
+          "file": "images/digit-8.png"
+        },
+        {
+          "type": "png",
+          "name": "DIGIT_9",
+          "file": "images/digit-9.png"
+        },
+        {
+          "type": "png",
+          "name": "IMAGE_BACKGROUND",
+          "file": "images/background.png"
+        },
+        {
+          "type": "png",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/icon.png",
+          "menuIcon": true
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "@rebble/clay": "^1.0.10"
+  }
+}
