@@ -22,6 +22,23 @@
 #define PLANET_R 13
 #define ORBIT_R 21
 #define ORBIT_STROKE 3
+#elif PBL_DISPLAY_HEIGHT == 260
+// Gabbro (260x260 round): same glyph size as emery, centered and spread out
+// to use the full circular display while keeping every element inside the rim.
+#define DIGIT_W 68
+#define DIGIT_H 84
+#define H1_X 38
+#define HH_Y 38
+#define M2_RIGHT 220
+#define MM_Y 142
+#define MOON_X 208
+#define MOON_Y 60
+#define MOON_R 19
+#define PLANET_X 50
+#define PLANET_Y 190
+#define PLANET_R 13
+#define ORBIT_R 21
+#define ORBIT_STROKE 3
 #else
 #define DIGIT_W 48
 #define DIGIT_H 59

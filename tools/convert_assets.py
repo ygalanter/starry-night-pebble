@@ -26,7 +26,7 @@ GRAY_LEVELS = [0, 85, 170, 255]
 # (index 0 transparent, index 1 white). Pebble's font engine can't hold glyphs
 # this large in its glyph cache, so they ship as bitmaps; the C side re-tints
 # the palette with starColor at runtime.
-DIGIT_SIZES = [(61, ""), (86, "~emery")]  # font pt, resource tag suffix
+DIGIT_SIZES = [(61, ""), (86, "~emery"), (86, "~gabbro")]  # font pt, resource tag suffix
 THRESHOLD = 96
 
 
@@ -76,7 +76,7 @@ def quantize_4gray(im):
 
 def make_backgrounds():
     src = Image.open(SRC).convert("L")
-    for w, h, tag in [(144, 168, "basalt"), (200, 228, "emery")]:
+    for w, h, tag in [(144, 168, "basalt"), (200, 228, "emery"), (260, 260, "gabbro")]:
         quantize_4gray(cover_crop(src, w, h)).save(f"{OUT}/background~{tag}.png")
     # Threshold rather than dither: the source's faint gradients dither into
     # speckle noise on 1-bit; a threshold keeps only the actual stars.
